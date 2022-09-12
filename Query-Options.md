@@ -25,6 +25,15 @@ The following are the **default options** that the library starts off with:
 ## dumpResult
 
 If set to true, the return result from query functions will have extra info about the search. This will be in the format of an object with the properties: query, folder, match, matchtype, options, filename, result.
+
+query: The query that was passed into the query function.
+folder: The folder we're searching in. Enum [genshindb.Folder](https://github.com/theBowja/genshin-db/blob/main/src/folder.js)
+match: The name of the data that the autocompleted query matched.
+matchtype: The type of match. Enum [genshindb.MatchType](https://github.com/theBowja/genshin-db/blob/main/src/main.js#L70)
+options:
+filename:
+result: 
+
 <details>
 <summary>genshindb.characters('jade')</summary>
 
