@@ -90,6 +90,7 @@ If set to true, the return result from query functions will have extra info abou
 [Finished in 705ms]
 ```
 </details>
+
 ## matchNames
 
 ## matchAltNames
