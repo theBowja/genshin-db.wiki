@@ -12,6 +12,15 @@ The following are the **default options** that the library starts off with:
 }
 ````
 
+- [dumpResult](#dumpResult)
+- [matchNames](#matchNames)
+- [matchAltNames](#matchAltNames)
+- [matchAliases](#matchAliases)
+- [matchCategories](#matchCategories)
+- [verboseCategories](#verboseCategories)
+- [queryLanguages](#queryLanguages)
+- [resultLanguage](#resultLanguage)
+
 ## dumpResult
 
 ## matchNames
