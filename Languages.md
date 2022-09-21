@@ -15,4 +15,4 @@ enum Language {
     Vietnamese         = "Vietnamese"
 }
 ```
-Access using `genshindb.Language`for example `genshindb.Language.English`.
+Access using `genshindb.Language` for example `genshindb.Language.English`.
