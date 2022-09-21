@@ -15,4 +15,6 @@ enum Language {
     Vietnamese         = "Vietnamese"
 }
 ```
-Access using `genshindb.Language` for example `genshindb.Language.English`.
+Access this enum using `genshindb.Language` for example `genshindb.Language.English`.
+
+Or using destructuring `const { Language } = require('genshin-db');` for example `Language.English`.
