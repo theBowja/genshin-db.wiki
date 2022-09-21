@@ -19,5 +19,5 @@ Access this enum using `genshindb.Language` for example `genshindb.Language.Engl
 
 Or using destructuring `const { Language } = require('genshin-db');` for example `Language.English`.
 
-[Source code](https://github.com/theBowja/genshin-db/blob/main/src/language.js#L3)
+[Source code](https://github.com/theBowja/genshin-db/blob/main/src/language.js#L3)\
 [Typescript typing](https://github.com/theBowja/genshin-db/blob/main/types/enums.d.ts#L2)
